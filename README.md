@@ -41,7 +41,7 @@ python run_scanner.py verify PAIR_ID   # only after reading both
 python run_scanner.py stats            # dataset summary + top episodes
 ```
 
-## What the data answers (the writeup outline)
+## What the data answers
 
 - Distribution of gross and net (fee-adjusted) gaps across pairs
 - % of observations with positive net edge, split verified vs unverified
@@ -50,17 +50,6 @@ python run_scanner.py stats            # dataset summary + top episodes
 - Timing: do episodes cluster pre-game vs in-play vs market open?
 - Lead/lag: which venue's price moves first? (stage-2 extension —
   requires storing mid prices per venue per cycle; schema supports it)
-
-## Honest-methodology notes (put these in the paper)
-
-- Top-of-book only for now; walking full depth is a listed extension.
-- Polling at 15s undercounts short-lived episodes — report lifetimes as
-  right-censored at the poll interval, and say so.
-- Positive net edge is a *candidate*: it assumes settlement equivalence
-  (hence the human-verification workflow), simultaneous fills (leg risk),
-  and current fee schedules.
-- Unverified pairs are logged and labeled, not dropped: "apparent arbs on
-  non-equivalent contracts" is itself a finding.
 
 ## Structure
 
