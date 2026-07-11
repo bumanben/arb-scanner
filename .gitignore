@@ -1,0 +1,14 @@
+# virtualenv
+venv/
+
+# collected data (SQLite; grows every 15s while the scanner runs)
+*.db
+*.db-journal
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# os
+.DS_Store
